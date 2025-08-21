@@ -1,0 +1,513 @@
+body {
+  background-color: hsl(219, 38%, 12%);
+  color: #cdd6d1;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 30px 20px 50px;
+}
+
+.main-title {
+  font-size: 50px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.new-span {
+  font-size: 22px;
+}
+
+.grid {
+  display: grid;
+  /* display: flex;
+  flex-wrap: wrap; */
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  row-gap: 30px;
+  row-gap: 60px;
+  margin-top: 60px;
+  justify-items: center;
+}
+
+@keyframes palpitar {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.card > img {
+  position: absolute;
+  filter: drop-shadow(2px 10px 2px black);
+  left: 27px;
+  bottom: 160px;
+  width: 200px;
+  border-radius: 40px;
+}
+
+.card:hover {
+  animation: palpitar 1s infinite ease-in-out;
+}
+
+.card {
+  width: 265px;
+  position: relative;
+  padding-top: 130px;
+  margin-top: 25px;
+  margin-bottom: 35px;
+  /* border-style: solid; */
+  text-align: center;
+  font-weight: bold;
+  font-size: large;
+  border-radius: 40px;
+  border-top: none;
+  /* background: linear-gradient(#7ac74c, #131b2a); */
+}
+
+.type-container {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: space-around;
+  align-items: center;
+  padding: 5px;
+}
+
+.type-container > div {
+  margin-top: -10px;
+  padding: 8px;
+  border-radius: 15px;
+}
+
+.type-container > div > div {
+  border: 1px solid black;
+  box-shadow: 0 0 10px 2px black;
+}
+
+/* Bordes según tipo */
+.type-box-Hierba {
+  border: 2px solid #7ac74c;
+  background-color: #6390f0;
+}
+.type-box-Normal {
+  border: 2px solid #a8a77a;
+}
+.type-box-Luchador {
+  border: 2px solid #c22e28;
+}
+.type-box-Volador {
+  border: 2px solid #a98ff3;
+}
+.type-box-Veneno {
+  border: 2px solid #a33ea1;
+}
+.type-box-Tierra {
+  border: 2px solid #e2bf65;
+}
+.type-box-Roca {
+  border: 2px solid #b6a136;
+}
+.type-box-Insecto {
+  border: 2px solid #a6b91a;
+}
+.type-box-Fantasma {
+  border: 2px solid #735797;
+}
+.type-box-Metal {
+  border: 2px solid #b7b7ce;
+}
+.type-box-Fuego {
+  border: 2px solid #ee8130;
+}
+.type-box-Agua {
+  border: 2px solid #6390f0;
+}
+/* --------aqui hierba--------- */
+.type-box-Electrico {
+  border: 2px solid #f7d02c;
+}
+.type-box-Psiquico {
+  border: 2px solid #f95587;
+}
+.type-box-Hielo {
+  border: 2px solid #96d9d6;
+}
+.type-box-Dragon {
+  border: 2px solid #6f35fc;
+}
+.type-box-Oscuro {
+  border: 2px solid #705746;
+}
+.type-box-Hada {
+  border: 2px solid #d685ad;
+}
+
+.pagination {
+  margin-bottom: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination button {
+  background-color: #94c5d4;
+  color: black;
+  margin: 7px;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.pagination button:hover {
+  background-color: #297185;
+  color: white;
+}
+
+#page-numbers button {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#page-numbers button:not(.active):hover {
+  background-color: #94c5d4;
+  transform: scale(1.05);
+}
+
+#page-numbers button.active {
+  background-color: #2f859d;
+  color: white;
+  border-color: white;
+}
+
+form {
+  position: relative;
+  margin-bottom: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 600px;
+  gap: 12px;
+  align-items: center;
+}
+.container-searcher {
+  margin-bottom: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  flex: 1 1 250px;
+  padding: 12px 15px;
+  font-size: 18px;
+  border: 2px solid #95a5a6;
+  border-radius: 30px;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #2980b9;
+  outline: none;
+}
+
+#btnBuscar {
+  padding: 12px 25px;
+  background-color: #94c5d4;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 100px;
+}
+
+#btnBuscar:hover {
+  background-color: #2f859d;
+  color: white;
+}
+
+/* Checkbox personalizado tipo switch */
+.shiny-switch {
+  display: flex; /*hace que los hijos (checkbox oculto, slider y texto) se acomoden en fila*/
+  align-items: center;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+  user-select: none; /*evita que el usuario pueda seleccionar texto accidentalmente*/
+  gap: 10px; /*separa visualmente los hijos con 10px*/
+  font-weight: 600;
+}
+
+.shiny-switch input {
+  display: none; /*Oculta el checkbox real (input) para que no se vea*/
+}
+
+.shiny-switch .slider {
+  position: relative;
+  width: 45px;
+  height: 24px;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: background-color 0.3s ease;
+}
+
+/*Crea un círculo blanco (el “botón” del interruptor)*/
+.shiny-switch .slider::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  top: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.shiny-switch input:checked + .slider {
+  background-color: #2f859d; /*Cuando el checkbox está marcado cambia el fondo del slider a verde*/
+}
+
+.shiny-switch input:checked + .slider::before {
+  transform: translateX(
+    21px
+  ); /*Mueve el círculo blanco 21px a la derecha, simulando que el switch se desliza cuando está activo*/
+}
+
+/* Sugerencias de autocompletado */
+.suggestions {
+  position: absolute;
+  left: 16px;
+  top: 48px; /*separa verticalmente debajo del input*/
+  width: 53%;
+  max-height: 190px;
+  overflow-y: auto; /*para scroll vertical*/
+  background-color: white;
+  border-radius: 10px;
+  z-index: 15; /*para estar encima de otros elementos*/
+  text-align: left;
+}
+
+.suggestion-item {
+  padding: 10px 15px;
+  color: #12496a;
+  cursor: pointer;
+  font-size: 15px;
+  text-transform: capitalize; /*primera letra en mayúscula*/
+  border-bottom: 1px solid #121b3e; /*primera letra en mayúscula*/
+  transition: background-color 0.2s ease;
+}
+
+.suggestion-item:last-child {
+  border-bottom: none; /*La última sugerencia no tiene línea inferior para que no se vea cortada*/
+}
+
+.suggestion-item:hover {
+  background-color: #2f859d; /*cambio de color*/
+  color: white;
+}
+
+#detailContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* tres columnas iguales */
+  gap: 20px; /* espacio entre columnas */
+  padding: 20px;
+  align-items: stretch; /* alinea las columnas arriba */
+}
+
+.litle-box {
+  padding: 10px;
+}
+
+.name-detail {
+  margin-top: 20px;
+  background-color: #94c5d4;
+  border-radius: 30px;
+  box-shadow: 5px 5px 15px gray;
+}
+
+.col-1,
+.col-2,
+.col-3 {
+  /* background: #fff; */
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  animation: flotar 3s ease-in-out infinite;
+
+  /* Centrando contenido */
+  display: flex;
+  flex-direction: column; /* contenido en columna */
+  justify-content: center; /* centrado vertical */
+  align-items: center; /* centrado horizontal */
+  text-align: center; /* centra texto */
+}
+
+.img-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.img-wrapper img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(10px 10px 10px black);
+  animation: rotarSuave 4s ease-in-out infinite;
+}
+
+@keyframes flotar {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rotarSuave {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+h2 {
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 30px;
+  margin: 0 0 6px;
+  color: #12091c;
+  text-align: center;
+}
+
+.pokemon-id {
+  font-weight: 700;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: black;
+}
+
+.types-container {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+.types-container img {
+  width: 100px;
+  height: 30px;
+}
+
+.description {
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.5; /*buena separacion de lineas*/
+  color: #12091c;
+  margin-bottom: 30px;
+  text-align: center;
+  padding: 0 10px;
+}
+
+strong {
+  color: #12091c;
+  width: 20px;
+  text-align: start;
+}
+
+.info-row {
+  /*es un contenedor que agrupa datos clave (ejemplo: peso, altura)*/
+  display: flex;
+  justify-content: space-around; /*distribuye los elementos con espacio igual alrededor de ellos*/
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 18px;
+  color: #2c3e50;
+  background: #94c5d4;
+  border-radius: 30px;
+  padding: 70px;
+  box-shadow: 5px 5px 15px gray;
+}
+.info-row div {
+  flex: 1;
+  text-align: center;
+}
+
+.stats-container {
+  margin-bottom: 30px; /*Contenedor para las estadisticas, con espacio abajo para separacion*/
+  width: 300px;
+  align-items: center;
+  margin: auto;
+  background: #94c5d4;
+  border-radius: 30px;
+  padding: 20px;
+  box-shadow: 5px 5px 15px gray;
+}
+
+.stat {
+  margin-bottom: 16px; /*es cada fila individual de una estadistica*/
+}
+.stat-name {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: #34495e;
+  text-align: start;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 15px;
+}
+.stat-bar-container {
+  /*crea una barra gris claro, redondeada, que actua como fondo para la barra que indicara el valor*/
+  width: 100%;
+  background: #ecf0f1;
+  border-radius: 12px;
+  height: 20px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.stat-bar {
+  height: 20px;
+  border-radius: 12px;
+}
+
+.moves {
+  font-size: 17px;
+  font-weight: 600;
+  color: #34495e;
+}
+.moves-list {
+  margin-top: 8px;
+  font-weight: 400;
+  font-style: normal;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+  font-weight: bold;
+}

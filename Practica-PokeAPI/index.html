@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Pokedex</title>
+  </head>
+  <body>
+    <div>
+      <h1 class="main-title">Pokedex</h1>
+
+      <div class="container-searcher">
+        <h1 id="titulo">Buscador de Pokémon</h1>
+        <form id="searchForm" autocomplete="off">
+          <!--le indica al navegador que no guarde ni sugiera valores anteriores en los inputs dentro del formulario-->
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Escribe el nombre o ID de un Pokémon"
+          />
+          <button type="submit" id="btnBuscar">Buscar</button>
+
+          <label class="shiny-switch">
+            <input type="checkbox" id="shinyToggle" />
+            <span class="slider"></span>Ver shiny</label
+          >
+
+          <div id="suggestions" class="suggestions"></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="detailContainer">
+      <!-- <div id="pokemonDetail"></div> -->
+    </div>
+
+    <div class="pagination">
+      <button id="prev-btn">Anterior</button>
+      <div id="page-numbers"></div>
+      <button id="next-btn">Siguiente</button>
+    </div>
+
+    <div id="pokemon-container" class="grid"></div>
+  </body>
+  <script src="script.js"></script>
+</html>
